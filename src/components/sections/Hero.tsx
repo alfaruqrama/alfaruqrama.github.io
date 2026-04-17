@@ -1,5 +1,6 @@
 "use client";
 import { motion, type Easing } from "framer-motion";
+import Image from "next/image";
 import { Mail, Phone, ChevronDown } from "lucide-react";
 import GithubIcon from "@/components/ui/GithubIcon";
 import { HERO_DATA } from "@/lib/data";
@@ -33,6 +34,19 @@ export default function Hero() {
         initial="hidden"
         animate="visible"
       >
+        {/* Profile photo */}
+        <motion.div variants={item} className="mb-2">
+          <div className="relative w-32 h-32 sm:w-40 sm:h-40 rounded-full overflow-hidden ring-4 ring-primary/20 shadow-xl shadow-primary/10">
+            <Image
+              src="/images/profile.jpg"
+              alt={HERO_DATA.name}
+              fill
+              className="object-cover"
+              priority
+            />
+          </div>
+        </motion.div>
+
         {/* Subtitle chip */}
         <motion.div variants={item}>
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20">
