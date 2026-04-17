@@ -33,7 +33,7 @@ export default function Navbar() {
       className={clsx(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-white/80 dark:bg-navy/80 backdrop-blur-md shadow-sm border-b border-slate-200/50 dark:border-slate-700/50"
+          ? "bg-white/95 dark:bg-navy/95 shadow-md border-b border-slate-200/50 dark:border-slate-700/50"
           : "bg-transparent"
       )}
     >
