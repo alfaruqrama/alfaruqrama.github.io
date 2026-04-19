@@ -17,7 +17,7 @@ export default function SectionWrapper({ id, className, children }: Props) {
   return (
     <section id={id} ref={ref}>
       <motion.div
-        className={clsx("max-w-6xl mx-auto px-4 py-20", className)}
+        className={clsx("max-w-6xl mx-auto px-6 sm:px-8 py-24 sm:py-32", className)}
         initial={{ opacity: 0, y: 40 }}
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.6, ease }}

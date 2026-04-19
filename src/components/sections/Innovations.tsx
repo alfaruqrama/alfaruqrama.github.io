@@ -8,12 +8,12 @@ export default function Innovations() {
 
   return (
     <SectionWrapper id="innovations">
-      <div className="mb-10">
-        <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
+      <div className="mb-16">
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white">
           Proyek & <span className="text-primary">Inovasi</span>
         </h2>
-        <div className="w-12 h-1 bg-primary rounded-full mt-3" />
-        <p className="text-slate-600 dark:text-slate-400 mt-3 max-w-2xl">
+        <div className="w-16 h-1.5 bg-primary rounded-full mt-6" />
+        <p className="text-lg text-slate-600 dark:text-slate-400 mt-6 max-w-3xl">
           Inovasi digital yang saya kembangkan untuk meningkatkan efisiensi dan kualitas layanan
           laboratorium.
         </p>
@@ -21,7 +21,7 @@ export default function Innovations() {
 
       {/* Featured project(s) */}
       {featured.length > 0 && (
-        <div className="mb-8">
+        <div className="mb-10">
           {featured.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
@@ -29,7 +29,7 @@ export default function Innovations() {
       )}
 
       {/* Other projects */}
-      <div className="grid md:grid-cols-2 gap-6">
+      <div className="grid md:grid-cols-2 gap-8">
         {others.map((project) => (
           <ProjectCard key={project.id} project={project} />
         ))}

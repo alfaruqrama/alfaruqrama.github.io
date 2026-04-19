@@ -6,17 +6,17 @@ import { Briefcase } from "lucide-react";
 export default function Experience() {
   return (
     <SectionWrapper id="experience">
-      <div className="mb-10">
-        <h2 className="text-3xl font-bold text-slate-900 dark:text-white">
+      <div className="mb-16">
+        <h2 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white">
           Pengalaman <span className="text-primary">Kerja</span>
         </h2>
-        <div className="w-12 h-1 bg-primary rounded-full mt-3" />
+        <div className="w-16 h-1.5 bg-primary rounded-full mt-6" />
       </div>
 
-      <div className="max-w-2xl">
-        <div className="flex items-center gap-2 mb-6">
-          <Briefcase size={20} className="text-primary" />
-          <h3 className="font-semibold text-slate-900 dark:text-white">Riwayat Karir</h3>
+      <div className="max-w-3xl">
+        <div className="flex items-center gap-3 mb-8">
+          <Briefcase size={24} className="text-primary" />
+          <h3 className="text-2xl font-bold text-slate-900 dark:text-white">Riwayat Karir</h3>
         </div>
         <div className="flex flex-col">
           {EXPERIENCE_DATA.map((exp, i) => (

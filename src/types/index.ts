@@ -19,14 +19,17 @@ export interface Project {
   metrics?: Metric[];
   featured?: boolean;
   status?: string;
+  images?: string[];
+  videoUrl?: string;
 }
 
 export interface Achievement {
   title: string;
   event: string;
   year: string;
-  position: "1" | "2" | "3" | "harapan";
+  position: "1" | "2" | "3" | "harapan" | "partisipan";
   description?: string;
+  certificate?: string;
 }
 
 export interface SkillGroup {

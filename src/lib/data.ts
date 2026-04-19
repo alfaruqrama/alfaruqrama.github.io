@@ -1,14 +1,12 @@
 import type { TimelineEntry, Project, Achievement, SkillGroup } from "@/types";
 
 export const HERO_DATA = {
-  name: "Rama Al Faruq M",
-  credentials: "A.Md. Kes.",
+  name: "Rama Al Faruq M, A.Md.Kes.",
   title: "Ahli Teknologi Laboratorium Medis",
   workplace: "RS Petrokimia Gresik",
   tagline:
     "Menggabungkan ketelitian ilmu laboratorium dengan inovasi teknologi untuk layanan kesehatan yang lebih baik.",
   links: {
-    github: "https://github.com/alfaruqrama",
     email: "afaruqrama@gmail.com",
     phone: "089612993905",
   },
@@ -68,11 +66,13 @@ export const INNOVATIONS_DATA: Project[] = [
   {
     id: "scandals",
     title: "SCANDALS",
-    subtitle: "Scan Result & LIMS Integration for Laboratory Service",
+    subtitle: "Juara 1 — Konvensi Inovasi RS Petrokimia Gresik, PT Petro Graha Medika, & KIPG PT Petrokimia Gresik 2025",
     description:
-      "Sistem integrasi worklist alat dengan LIMS dan distribusi hasil berbasis QR Code. Pasien dapat mengakses hasil pemeriksaan secara digital, memangkas waktu pemeriksaan dan menghilangkan penggunaan kertas.",
+      "Scan Result and LIMS Integration for Laboratory Service — Juara 1 Kategori SS di tiga jenjang konvensi inovasi (KIRSPG, KIPGM, KIPG XXXIX). Memangkas waktu pemeriksaan 180 → 120 menit, kepuasan pasien 82% → 98%.",
     tags: ["LIMS", "QR Code", "Digitalisasi", "Google Apps Script"],
     featured: true,
+    videoUrl: "https://youtu.be/MqGQDd0PpOU",
+    images: ["/images/projects/scandals-2025.jpg"],
     metrics: [
       { label: "Waktu pemeriksaan", value: "180 → 120 mnt" },
       { label: "Kesalahan distribusi", value: "0%" },
@@ -88,6 +88,7 @@ export const INNOVATIONS_DATA: Project[] = [
     description:
       "Pengembangan SCANDALS dengan fitur survei kepuasan pelanggan digital. QR Code pada struk hasil mengarahkan pasien ke form survei digital — data masuk sistem secara otomatis.",
     tags: ["Survei Digital", "QR Code", "SCANDALS", "Customer Satisfaction"],
+    images: ["/images/projects/scandals-lebih-dekat-di-hati.jpeg"],
     metrics: [
       { label: "Metode survei", value: "100% Digital" },
       { label: "Rekapitulasi", value: "Otomatis" },
@@ -101,6 +102,7 @@ export const INNOVATIONS_DATA: Project[] = [
     description:
       "Dashboard interaktif untuk monitoring kunjungan harian, bulanan, dan omset laboratorium secara real-time menggunakan Google Apps Script dan Google Sheets sebagai backend.",
     tags: ["Google Apps Script", "Google Sheets", "Dashboard", "Looker Studio"],
+    images: ["/images/projects/kunjungan-1.png", "/images/projects/kunjungan-2.png"],
     metrics: [
       { label: "Data monitoring", value: "Real-time" },
       { label: "Status", value: "Siap deploy" },
@@ -114,6 +116,7 @@ export const INNOVATIONS_DATA: Project[] = [
     description:
       "Foto struk hasil alat → AI membaca hasil (OCR) → data terekam ke Spreadsheet → grafik kontrol QC terbentuk otomatis. Menghilangkan input manual dan risiko kesalahan pencatatan QC.",
     tags: ["OCR", "AI", "Quality Control", "Google Sheets", "Otomasi"],
+    images: ["/images/projects/qc-01.png", "/images/projects/qc-02.png"],
     metrics: [
       { label: "Input manual", value: "0%" },
       { label: "Status", value: "Siap deploy" },
@@ -127,6 +130,7 @@ export const INNOVATIONS_DATA: Project[] = [
     description:
       "Sistem pencatatan suhu digital laboratorium yang terhubung dengan Fonnte (WhatsApp API). Alert otomatis dikirim via WhatsApp jika suhu menyimpang dari batas normal.",
     tags: ["Google Sheets", "Webhook", "WhatsApp API", "Fonnte", "IoT"],
+    images: ["/images/projects/suhu.png"],
     metrics: [
       { label: "Alert sistem", value: "Otomatis" },
       { label: "Channel", value: "WhatsApp" },
@@ -142,14 +146,16 @@ export const ACHIEVEMENTS_DATA: Achievement[] = [
     year: "2025",
     position: "1",
     description: "Inovasi SCANDALS — memangkas waktu pemeriksaan 180 → 120 menit.",
+    certificate: "/images/certificates/kipg-scandals-2025.jpg",
   },
   {
     title: "Best Performance",
-    event: "Konvensi Inovasi RS Petrokimia Gresik 2025",
-    year: "2025",
+    event: "Konvensi Inovasi RS Petrokimia Gresik ke-4 2026",
+    year: "2026",
     position: "1",
     description:
-      "Inovasi SCANDALS Lebih Dekat Di Hati — Integrasi Survei Kepuasan Pelanggan dalam Sistem QR SCANDALS.",
+      "Inovasi SCANDALS Lebih Dekat Di Hati — Integrasi Survei Kepuasan dalam Sistem QR SCANDALS.",
+    certificate: "/images/certificates/kirspg-2026-partisipan.jpg",
   },
   {
     title: "Juara 1 Kategori SS",
@@ -164,6 +170,7 @@ export const ACHIEVEMENTS_DATA: Achievement[] = [
     year: "2025",
     position: "1",
     description: "Inovasi SCANDALS — tingkat rumah sakit.",
+    certificate: "/images/certificates/kirspg-2025-juara1-ss.jpeg",
   },
   {
     title: "Juara Harapan 2 Kategori Putra",
@@ -212,6 +219,4 @@ export const CONTACT_DATA = {
   phone: "089612993905",
   address: "Banjarsari Asri AB/15, Cerme, Gresik, Jawa Timur",
   workplace: "RS Petrokimia Gresik, Gresik",
-  github: "https://github.com/alfaruqrama",
-  githubHandle: "alfaruqrama",
 };
