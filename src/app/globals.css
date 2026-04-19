@@ -3,13 +3,13 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
-  --color-primary: #0D9488;
-  --color-primary-light: #14B8A6;
-  --color-primary-dark: #0F766E;
-  --color-accent: #0EA5E9;
-  --color-navy: #0F172A;
-  --color-navy-card: #1E293B;
-  --color-navy-border: #334155;
+  --color-primary: #E84545;
+  --color-primary-light: #F06565;
+  --color-primary-dark: #C53030;
+  --color-accent: #FF6B6B;
+  --color-navy: #3C3C3C;
+  --color-navy-card: #4A4A4A;
+  --color-navy-border: #5A5A5A;
   --color-gold: #F59E0B;
   --color-gold-light: #FCD34D;
 
@@ -27,19 +27,19 @@ body {
 }
 
 .dark body {
-  background: #0F172A;
-  color: #F1F5F9;
+  background: #3C3C3C;
+  color: #EDEDED;
 }
 
 /* Selection color */
 ::selection {
-  background-color: #0D948833;
+  background-color: #E8454533;
   color: #0F172A;
 }
 
 .dark ::selection {
-  background-color: #0D948855;
-  color: #F1F5F9;
+  background-color: #E8454555;
+  color: #EDEDED;
 }
 
 /* Scrollbar styling */
@@ -57,7 +57,7 @@ body {
 }
 
 .dark ::-webkit-scrollbar-thumb {
-  background: #334155;
+  background: #5A5A5A;
 }
 
 ::-webkit-scrollbar-thumb:hover {
@@ -65,5 +65,5 @@ body {
 }
 
 .dark ::-webkit-scrollbar-thumb:hover {
-  background: #475569;
+  background: #6A6A6A;
 }
