@@ -16,6 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://alfaruqrama.github.io"),
   title: "Rama Al Faruq M, A.Md. Kes. — Portofolio",
   description:
     "Portofolio Rama Al Faruq M — Ahli Teknologi Laboratorium Medis di RS Petrokimia Gresik. Inovator digital di bidang laboratorium klinik.",
@@ -32,6 +33,7 @@ export const metadata: Metadata = {
     title: "Rama Al Faruq M, A.Md. Kes. — Portofolio",
     description:
       "Ahli Teknologi Laboratorium Medis & Inovator Digital di RS Petrokimia Gresik.",
+    url: "https://alfaruqrama.github.io",
     type: "website",
     locale: "id_ID",
   },
